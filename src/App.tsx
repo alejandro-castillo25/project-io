@@ -143,6 +143,7 @@ function App() {
       </main>
 
       <header className="p-4 bg-card/75 backdrop-blur-xs border border-b-border h-16 w-full flex items-center fixed top-0">
+        <img src="/icon.png" alt="icon" className="size-12 mr-4"/>
         <h1>Flujo Máximo</h1>
         <Button
           className="ml-auto"
